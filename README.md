@@ -78,7 +78,7 @@ The sector is **moderately concentrated**: the **top 5 players (ADP, Paychex, Pa
 
 ## 🔓 Open-Source GitHub Projects
 
-| Stars | Project | License | Description | Best For |
+| GitHub_Stars | Project | License | Description | Best For |
 |-------|---------|---------|-------------|----------|
 | [![odoo/odoo](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | **[Odoo](https://github.com/odoo/odoo)** (56,554 ⭐) | LGPL-3.0 | Full ERP with modular payroll, HR, accounting; 50M+ users worldwide | Organizations wanting complete ERP + payroll in one platform |
 | [![frappe/erpnext](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | **[ERPNext](https://github.com/frappe/erpnext)** (42,244 ⭐) | GPL-3.0 | 100% open-source ERP with payroll, HR, accounting, manufacturing | Businesses wanting full ERP stack with integrated payroll |
@@ -92,7 +92,7 @@ The sector is **moderately concentrated**: the **top 5 players (ADP, Paychex, Pa
 | [![tryton/tryton](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers) | **[Tryton](https://github.com/tryton/tryton)** (252 ⭐) | GPL-3.0 | Modular ERP with payroll, accounting, party management | Python shops wanting lightweight ERP with payroll |
 | [![devag7/jantahr](https://img.shields.io/github/stars/devag7/jantahr?style=social&color=white)](https://github.com/devag7/jantahr/stargazers) | **[JantaHR](https://github.com/devag7/jantahr)** (1 ⭐) | AGPL-3.0 | India statutory payroll: PF, ESI, TDS, professional tax, filing artifacts | Indian SMBs needing complete self-hosted compliance platform |
 
-> **Sorting**: By GitHub stars descending. Star badges link to each repo's stargazers page. Click to see who starred!
+> **Sorting**: By GitHub_Stars descending. Stars_Badges link to each repo's stargazers page. Click to see who starred!
 
 ### Additional Notable Open-Source Options
 
